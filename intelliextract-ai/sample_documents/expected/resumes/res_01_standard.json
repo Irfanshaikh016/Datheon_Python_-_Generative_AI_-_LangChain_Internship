@@ -1,0 +1,45 @@
+{
+  "full_name": "KAVYA MENON",
+  "email": "kavya.menon@example.org",
+  "phone_number": "+91-9000010001",
+  "location": "Kochi, India",
+  "professional_summary": "Backend Python engineer focused on REST APIs, data validation, and cloud microservices.",
+  "technical_skills": {
+    "value": ["Python", "FastAPI", "Pydantic", "PostgreSQL", "Docker", "Pytest"],
+    "source_quote": "Python, FastAPI, Pydantic, PostgreSQL, Docker, Pytest",
+    "is_ambiguous": false,
+    "ambiguity_reason": null
+  },
+  "education": [
+    {
+      "institution": "Cochin Tech University",
+      "degree": "B.Tech",
+      "field_of_study": "Computer Science",
+      "start_date": "2020-08-01",
+      "end_date": "2024-05-15",
+      "grade_or_gpa": "8.6",
+      "source_quote": "Cochin Tech University | B.Tech in Computer Science | 2020-08-01 to 2024-05-15 | CGPA: 8.6"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "BlueWave Software",
+      "job_title": "Junior Backend Engineer",
+      "location": "Kochi, India",
+      "start_date": "2024-06-01",
+      "end_date": "2025-12-31",
+      "is_current": false,
+      "responsibilities": [
+        "Designed FastAPI services for order processing and schema validation."
+      ],
+      "source_quote": "BlueWave Software | Junior Backend Engineer | Kochi, India | 2024-06-01 to 2025-12-31"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "languages": [
+    {"language": "English", "proficiency": "Fluent"},
+    {"language": "Malayalam", "proficiency": "Native"}
+  ],
+  "ambiguities": []
+}

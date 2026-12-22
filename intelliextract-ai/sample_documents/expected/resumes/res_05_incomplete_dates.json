@@ -1,0 +1,53 @@
+{
+  "full_name": "TARIQ AL-MANSOOR",
+  "email": "tariq.m@example.com",
+  "phone_number": null,
+  "location": null,
+  "professional_summary": null,
+  "technical_skills": {
+    "value": ["Java", "Spring Boot", "MySQL"],
+    "source_quote": "Technical Skills: Java, Spring Boot, MySQL",
+    "is_ambiguous": false,
+    "ambiguity_reason": null
+  },
+  "education": [
+    {
+      "institution": "Gulf Institute of Technology",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "start_date": null,
+      "end_date": null,
+      "grade_or_gpa": null,
+      "source_quote": "Gulf Institute of Technology | B.Sc. Computer Science | 2021 - 2025"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "DesertTech Solutions",
+      "job_title": "Software Intern",
+      "location": null,
+      "start_date": null,
+      "end_date": null,
+      "is_current": null,
+      "responsibilities": [
+        "Assisted with backend unit tests."
+      ],
+      "source_quote": "DesertTech Solutions | Software Intern | 2024"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "languages": [],
+  "ambiguities": [
+    {
+      "field_name": "work_experience[0].start_date",
+      "reason": "Only year '2024' provided without month or day.",
+      "source_excerpt": "DesertTech Solutions | Software Intern | 2024"
+    },
+    {
+      "field_name": "education[0].start_date",
+      "reason": "Only years '2021 - 2025' provided without month or day.",
+      "source_excerpt": "Gulf Institute of Technology | B.Sc. Computer Science | 2021 - 2025"
+    }
+  ]
+}

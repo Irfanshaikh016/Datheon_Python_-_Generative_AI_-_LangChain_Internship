@@ -1,0 +1,11 @@
+TARIQ AL-MANSOOR
+Email: tariq.m@example.com
+
+Technical Skills: Java, Spring Boot, MySQL
+
+Work Experience:
+DesertTech Solutions | Software Intern | 2024
+- Assisted with backend unit tests.
+
+Education:
+Gulf Institute of Technology | B.Sc. Computer Science | 2021 - 2025

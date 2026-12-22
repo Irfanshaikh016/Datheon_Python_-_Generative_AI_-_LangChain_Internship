@@ -1,0 +1,8 @@
+ELENA ROSTOVA
+Email: elena.rostova@example.org | Phone: +44-7700900123 | London, UK
+
+Technical Skills: Python, FastAPI, Kubernetes, Terraform
+
+Work Experience:
+FinCloud UK | Platform Engineer | London, UK | 2025-02-01 to Present
+- Maintaining document ingestion microservices on Kubernetes.

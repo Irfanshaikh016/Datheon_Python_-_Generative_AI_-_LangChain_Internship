@@ -1,0 +1,12 @@
+ARJUN VERMA
+Email: arjun.verma@example.net | Bengaluru, India
+
+Technical Skills: Python, PyTorch, Scikit-learn, SQL
+
+Work Experience:
+1. PixelMetrics Ltd | Data Science Intern | Bengaluru | 2023-05-01 to 2023-08-31
+   - Evaluated classification models on synthetic datasets.
+2. Horizon AI Labs | Associate ML Engineer | Bengaluru | 2024-01-15 to 2025-02-28
+   - Built automated evaluation pipelines and model monitoring dashboards.
+3. CloudScale Systems | ML Engineer | Remote | 2025-03-10 to 2026-01-20
+   - Deployed structured LLM extraction services.

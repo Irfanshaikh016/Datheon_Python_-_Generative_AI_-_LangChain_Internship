@@ -1,0 +1,18 @@
+KAVYA MENON
+Email: kavya.menon@example.org | Phone: +91-9000010001 | Kochi, India
+
+Professional Summary:
+Backend Python engineer focused on REST APIs, data validation, and cloud microservices.
+
+Technical Skills:
+Python, FastAPI, Pydantic, PostgreSQL, Docker, Pytest
+
+Work Experience:
+BlueWave Software | Junior Backend Engineer | Kochi, India | 2024-06-01 to 2025-12-31
+- Designed FastAPI services for order processing and schema validation.
+
+Education:
+Cochin Tech University | B.Tech in Computer Science | 2020-08-01 to 2024-05-15 | CGPA: 8.6
+
+Languages:
+English (Fluent), Malayalam (Native)

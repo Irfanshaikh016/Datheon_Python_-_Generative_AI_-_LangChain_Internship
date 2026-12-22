@@ -1,0 +1,32 @@
+{
+  "full_name": "ELENA ROSTOVA",
+  "email": "elena.rostova@example.org",
+  "phone_number": "+44-7700900123",
+  "location": "London, UK",
+  "professional_summary": null,
+  "technical_skills": {
+    "value": ["Python", "FastAPI", "Kubernetes", "Terraform"],
+    "source_quote": "Technical Skills: Python, FastAPI, Kubernetes, Terraform",
+    "is_ambiguous": false,
+    "ambiguity_reason": null
+  },
+  "education": [],
+  "work_experience": [
+    {
+      "company": "FinCloud UK",
+      "job_title": "Platform Engineer",
+      "location": "London, UK",
+      "start_date": "2025-02-01",
+      "end_date": null,
+      "is_current": true,
+      "responsibilities": [
+        "Maintaining document ingestion microservices on Kubernetes."
+      ],
+      "source_quote": "FinCloud UK | Platform Engineer | London, UK | 2025-02-01 to Present"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "languages": [],
+  "ambiguities": []
+}

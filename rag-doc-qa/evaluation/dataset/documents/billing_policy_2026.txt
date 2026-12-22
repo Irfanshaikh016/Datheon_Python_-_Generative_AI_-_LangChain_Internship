@@ -1,0 +1,5 @@
+Updated Enterprise Billing Terms (Effective 2026)
+Refund Window: Customers may request a full refund within 30 calendar days of the original invoice date.
+Late Payment Fee: Overdue invoices incur a 5% monthly late fee after a 10-day grace period.
+Billing Support Hours: The billing support desk operates 24/7 for Enterprise tier customers and Monday through Friday 08:00 to 20:00 UTC for Standard tier customers.
+Accepted Payment Methods: Wire transfer, ACH, and corporate credit cards are supported.

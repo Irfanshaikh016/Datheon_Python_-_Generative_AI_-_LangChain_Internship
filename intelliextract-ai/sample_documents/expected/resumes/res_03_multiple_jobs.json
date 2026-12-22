@@ -1,0 +1,56 @@
+{
+  "full_name": "ARJUN VERMA",
+  "email": "arjun.verma@example.net",
+  "phone_number": null,
+  "location": "Bengaluru, India",
+  "professional_summary": null,
+  "technical_skills": {
+    "value": ["Python", "PyTorch", "Scikit-learn", "SQL"],
+    "source_quote": "Technical Skills: Python, PyTorch, Scikit-learn, SQL",
+    "is_ambiguous": false,
+    "ambiguity_reason": null
+  },
+  "education": [],
+  "work_experience": [
+    {
+      "company": "PixelMetrics Ltd",
+      "job_title": "Data Science Intern",
+      "location": "Bengaluru",
+      "start_date": "2023-05-01",
+      "end_date": "2023-08-31",
+      "is_current": false,
+      "responsibilities": [
+        "Evaluated classification models on synthetic datasets."
+      ],
+      "source_quote": "1. PixelMetrics Ltd | Data Science Intern | Bengaluru | 2023-05-01 to 2023-08-31"
+    },
+    {
+      "company": "Horizon AI Labs",
+      "job_title": "Associate ML Engineer",
+      "location": "Bengaluru",
+      "start_date": "2024-01-15",
+      "end_date": "2025-02-28",
+      "is_current": false,
+      "responsibilities": [
+        "Built automated evaluation pipelines and model monitoring dashboards."
+      ],
+      "source_quote": "2. Horizon AI Labs | Associate ML Engineer | Bengaluru | 2024-01-15 to 2025-02-28"
+    },
+    {
+      "company": "CloudScale Systems",
+      "job_title": "ML Engineer",
+      "location": "Remote",
+      "start_date": "2025-03-10",
+      "end_date": "2026-01-20",
+      "is_current": false,
+      "responsibilities": [
+        "Deployed structured LLM extraction services."
+      ],
+      "source_quote": "3. CloudScale Systems | ML Engineer | Remote | 2025-03-10 to 2026-01-20"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "languages": [],
+  "ambiguities": []
+}

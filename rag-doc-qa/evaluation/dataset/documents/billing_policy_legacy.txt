@@ -1,0 +1,5 @@
+Legacy Enterprise Billing Terms (Effective 2024)
+Refund Window: Customers may request a full refund within 14 calendar days of the original invoice date.
+Late Payment Fee: Overdue invoices incur a 2% monthly late fee after a 15-day grace period.
+Billing Support Hours: The billing support desk operates Monday through Friday from 09:00 to 17:00 UTC.
+Accepted Payment Methods: Wire transfer and ACH are supported for annual contracts.

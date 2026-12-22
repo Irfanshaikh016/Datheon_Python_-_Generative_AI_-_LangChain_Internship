@@ -1,0 +1,15 @@
+PRIYA NAIR
+Email: priya.nair@example.org | Chennai, India
+
+Technical Skills: Python, FastAPI, Google Gemini API, Redis
+
+Projects:
+1. IntelliExtract AI | Structured LLM pipeline and JSON validator | Technologies: Python, FastAPI, Pydantic | https://github.com/example/intelliextract-ai
+2. VectorSearch Lite | Lightweight document retriever | Technologies: Python, FAISS | https://github.com/example/vectorsearch-lite
+
+Certifications:
+- Google Cloud Associate Cloud Engineer | Google Cloud | Issued: 2025-03-01 | Expires: 2028-03-01 | ID: GCP-ACE-1029
+- AWS Certified Developer Associate | Amazon Web Services | Issued: 2024-11-15 | ID: AWS-DEV-8841
+
+Languages:
+English (Fluent), Tamil (Native)

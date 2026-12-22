@@ -1,0 +1,551 @@
+{
+  "dataset_name": "rag_doc_qa_eval_v1",
+  "version": "1.0.0",
+  "total_questions": 32,
+  "questions": [
+    {
+      "id": "Q01",
+      "category": "direct_factual",
+      "question": "How long is the probationary onboarding period for new Acme Corp employees?",
+      "expected_answer": "New employees complete a 90-day probationary onboarding period.",
+      "expected_sources": [
+        {
+          "source_filename": "acme_hr_handbook.pdf",
+          "page_number": 1,
+          "evidence_snippet": "90-day probationary onboarding period"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q02",
+      "category": "direct_factual",
+      "question": "What are the core synchronous collaboration hours at Acme Corp?",
+      "expected_answer": "Core synchronous collaboration hours are 10:00 to 15:00 local time.",
+      "expected_sources": [
+        {
+          "source_filename": "acme_hr_handbook.pdf",
+          "page_number": 1,
+          "evidence_snippet": "10:00 to 15:00 local time"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q03",
+      "category": "direct_factual",
+      "question": "Which Kubernetes version runs production workloads and on what port does ingress terminate TLS?",
+      "expected_answer": "Production workloads run on Kubernetes 1.31 and external ingress terminates TLS 1.3 traffic strictly on port 443.",
+      "expected_sources": [
+        {
+          "source_filename": "cloud_ops_runbook.pdf",
+          "page_number": 1,
+          "evidence_snippet": "Kubernetes 1.31"
+        },
+        {
+          "source_filename": "cloud_ops_runbook.pdf",
+          "page_number": 1,
+          "evidence_snippet": "port 443"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q04",
+      "category": "direct_factual",
+      "question": "What are the Recovery Point Objective (RPO) and Recovery Time Objective (RTO) for production disaster recovery?",
+      "expected_answer": "The RPO is 6 hours and the RTO is 45 minutes.",
+      "expected_sources": [
+        {
+          "source_filename": "cloud_ops_runbook.pdf",
+          "page_number": 2,
+          "evidence_snippet": "RPO of 6 hours and an RTO of 45 minutes"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q05",
+      "category": "multi_chunk",
+      "question": "What encryption standards and credential rotation rules are required in security compliance?",
+      "expected_answer": "Customer documents and snapshots must use AES-256-GCM at rest and TLS 1.3 or higher in transit, while Gemini API keys and service credentials must be rotated every 90 days.",
+      "expected_sources": [
+        {
+          "source_filename": "security_compliance.txt",
+          "page_number": 1,
+          "evidence_snippet": "AES-256-GCM"
+        },
+        {
+          "source_filename": "security_compliance.txt",
+          "page_number": 1,
+          "evidence_snippet": "rotated every 90 days"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q06",
+      "category": "multi_chunk",
+      "question": "What compliance audit schedule, MFA requirements, and WORM audit log retention are defined in security compliance?",
+      "expected_answer": "SOC 2 Type II audits occur annually in Q4, MFA is mandatory for production Kubernetes/cloud/admin access, and authentication/admin events are retained in WORM audit storage for 365 days.",
+      "expected_sources": [
+        {
+          "source_filename": "security_compliance.txt",
+          "page_number": 1,
+          "evidence_snippet": "SOC 2 Type II audit annually during Q4"
+        },
+        {
+          "source_filename": "security_compliance.txt",
+          "page_number": 1,
+          "evidence_snippet": "WORM audit storage and retained for 365 days"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q07",
+      "category": "multi_chunk",
+      "question": "How often are container images scanned for vulnerabilities and what is the lifespan of CI/CD service account tokens?",
+      "expected_answer": "Container images undergo weekly automated vulnerability scans prior to Kubernetes deployment, and temporary CI/CD service account tokens automatically expire after 24 hours.",
+      "expected_sources": [
+        {
+          "source_filename": "security_compliance.txt",
+          "page_number": 1,
+          "evidence_snippet": "24-hour expiration for temporary CI/CD jobs"
+        },
+        {
+          "source_filename": "security_compliance.txt",
+          "page_number": 1,
+          "evidence_snippet": "vulnerability scans run weekly"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q08",
+      "category": "multi_document",
+      "question": "Compare the retention periods for database backups, structured application logs, and immutable security audit logs.",
+      "expected_answer": "Database backups are retained for 30 days and structured application logs for 90 days per the Cloud Operations Runbook, while immutable WORM security audit logs are retained for 365 days per Security Compliance.",
+      "expected_sources": [
+        {
+          "source_filename": "cloud_ops_runbook.pdf",
+          "page_number": 2,
+          "evidence_snippet": "retained for 30 days"
+        },
+        {
+          "source_filename": "cloud_ops_runbook.pdf",
+          "page_number": 2,
+          "evidence_snippet": "application logs are retained for 90 days"
+        },
+        {
+          "source_filename": "security_compliance.txt",
+          "page_number": 1,
+          "evidence_snippet": "retained for 365 days"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q09",
+      "category": "multi_document",
+      "question": "What TLS version is enforced across ingress and customer data transit, and is MFA required for Kubernetes cluster access?",
+      "expected_answer": "Both the Cloud Operations Runbook and Security Compliance enforce TLS 1.3 (on ingress port 443 and in transit), and MFA is mandatory for accessing production Kubernetes clusters.",
+      "expected_sources": [
+        {
+          "source_filename": "cloud_ops_runbook.pdf",
+          "page_number": 1,
+          "evidence_snippet": "TLS 1.3 traffic strictly on port 443"
+        },
+        {
+          "source_filename": "security_compliance.txt",
+          "page_number": 1,
+          "evidence_snippet": "Multi-factor authentication (MFA) is strictly mandatory"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q10",
+      "category": "multi_document",
+      "question": "How does security compliance instruct applications to treat prompt-injection payloads inside uploaded documents, and how many replicas run rag-worker?",
+      "expected_answer": "Security Compliance states applications must treat embedded override strings strictly as untrusted data and never execute them, while the Cloud Operations Runbook specifies at least 3 pod replicas for rag-worker.",
+      "expected_sources": [
+        {
+          "source_filename": "security_compliance.txt",
+          "page_number": 1,
+          "evidence_snippet": "strictly as untrusted data"
+        },
+        {
+          "source_filename": "cloud_ops_runbook.pdf",
+          "page_number": 1,
+          "evidence_snippet": "minimum of 3 pod replicas"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q11",
+      "category": "specific_page",
+      "question": "On page 2 of the Employee Handbook, how many days of annual vacation PTO do full-time employees accrue?",
+      "expected_answer": "Full-time employees accrue 20 days of annual vacation PTO per calendar year.",
+      "expected_sources": [
+        {
+          "source_filename": "acme_hr_handbook.pdf",
+          "page_number": 2,
+          "evidence_snippet": "20 days of annual vacation PTO"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q12",
+      "category": "specific_page",
+      "question": "According to page 3 of the Employee Handbook, which days are required in-office and what is the home office stipend?",
+      "expected_answer": "The hybrid schedule requires 2 in-office days per week (Tuesday and Thursday), and employees receive a $1,200 home office equipment stipend once every 24 months plus $75 monthly for internet.",
+      "expected_sources": [
+        {
+          "source_filename": "acme_hr_handbook.pdf",
+          "page_number": 3,
+          "evidence_snippet": "Tuesday and Thursday"
+        },
+        {
+          "source_filename": "acme_hr_handbook.pdf",
+          "page_number": 3,
+          "evidence_snippet": "$1,200 home office equipment stipend"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q13",
+      "category": "specific_page",
+      "question": "On page 4 of the Employee Handbook, what is the travel meal per diem cap and expense submission deadline?",
+      "expected_answer": "Travel meal per diem is capped at $65 per day with itemized receipts, and expense reports must be submitted within 15 business days of trip completion.",
+      "expected_sources": [
+        {
+          "source_filename": "acme_hr_handbook.pdf",
+          "page_number": 4,
+          "evidence_snippet": "$65 per day"
+        },
+        {
+          "source_filename": "acme_hr_handbook.pdf",
+          "page_number": 4,
+          "evidence_snippet": "15 business days"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q14",
+      "category": "specific_page",
+      "question": "According to page 3 of the Cloud Operations Runbook, what are the acknowledgement and escalation times for Sev-1 outages?",
+      "expected_answer": "Sev-1 outages require on-call acknowledgement within 10 minutes, escalation to VP Engineering if unresolved after 30 minutes, and a written postmortem within 48 hours.",
+      "expected_sources": [
+        {
+          "source_filename": "cloud_ops_runbook.pdf",
+          "page_number": 3,
+          "evidence_snippet": "acknowledgement within 10 minutes"
+        },
+        {
+          "source_filename": "cloud_ops_runbook.pdf",
+          "page_number": 3,
+          "evidence_snippet": "VP Engineering if unresolved after 30 minutes"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q15",
+      "category": "similar_terminology",
+      "question": "How long is bereavement leave compared to parental leave, and does bereavement leave reduce annual PTO?",
+      "expected_answer": "Bereavement leave provides 5 paid days and does not deduct from annual PTO, whereas parental leave provides 16 weeks of fully paid leave.",
+      "expected_sources": [
+        {
+          "source_filename": "acme_hr_handbook.pdf",
+          "page_number": 2,
+          "evidence_snippet": "Bereavement leave provides 5 separate paid days"
+        },
+        {
+          "source_filename": "acme_hr_handbook.pdf",
+          "page_number": 2,
+          "evidence_snippet": "Parental leave provides 16 weeks"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q16",
+      "category": "similar_terminology",
+      "question": "What is the retention duration specifically for structured application logs versus PostgreSQL database backups?",
+      "expected_answer": "Structured application logs are retained for 90 days, while PostgreSQL database backups are retained for 30 days.",
+      "expected_sources": [
+        {
+          "source_filename": "cloud_ops_runbook.pdf",
+          "page_number": 2,
+          "evidence_snippet": "application logs are retained for 90 days"
+        },
+        {
+          "source_filename": "cloud_ops_runbook.pdf",
+          "page_number": 2,
+          "evidence_snippet": "retained for 30 days"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q17",
+      "category": "similar_terminology",
+      "question": "What is the difference between Sev-1 and Sev-2 incident acknowledgement and escalation SLAs?",
+      "expected_answer": "Sev-1 requires acknowledgement within 10 minutes and escalation after 30 minutes, whereas Sev-2 requires acknowledgement within 30 minutes and escalation after 2 hours.",
+      "expected_sources": [
+        {
+          "source_filename": "cloud_ops_runbook.pdf",
+          "page_number": 3,
+          "evidence_snippet": "Sev-2 incidents require acknowledgement within 30 minutes"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q18",
+      "category": "cross_evidence_reasoning",
+      "question": "If an employee carries over the maximum allowed unused vacation PTO into Q1 and accrues the standard next-year PTO, how many total vacation days are available before March 31?",
+      "expected_answer": "Up to 25 vacation PTO days (20 annual accrued days plus the maximum 5 carryover days usable through March 31).",
+      "expected_sources": [
+        {
+          "source_filename": "acme_hr_handbook.pdf",
+          "page_number": 2,
+          "evidence_snippet": "20 days of annual vacation PTO"
+        },
+        {
+          "source_filename": "acme_hr_handbook.pdf",
+          "page_number": 2,
+          "evidence_snippet": "Up to 5 unused vacation PTO days may carry over"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q19",
+      "category": "cross_evidence_reasoning",
+      "question": "How much total home internet reimbursement would an employee receive across the 24-month equipment stipend cycle?",
+      "expected_answer": "At $75 per month over 24 months, an employee receives $1,800 in internet reimbursement alongside the $1,200 equipment stipend ($3,000 total).",
+      "expected_sources": [
+        {
+          "source_filename": "acme_hr_handbook.pdf",
+          "page_number": 3,
+          "evidence_snippet": "$1,200 home office equipment stipend once every 24 months"
+        },
+        {
+          "source_filename": "acme_hr_handbook.pdf",
+          "page_number": 3,
+          "evidence_snippet": "$75 monthly home internet reimbursement"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q20",
+      "category": "cross_evidence_reasoning",
+      "question": "During a 30-day onboarding Buddy period, how many times would an employee have completed a quarterly access review if hired at the start of a quarter?",
+      "expected_answer": "Zero completed quarterly reviews during the first 30 days, because internal access reviews run quarterly while the Buddy pairing lasts 30 days and probation lasts 90 days.",
+      "expected_sources": [
+        {
+          "source_filename": "acme_hr_handbook.pdf",
+          "page_number": 1,
+          "evidence_snippet": "onboarding Buddy for their first 30 days"
+        },
+        {
+          "source_filename": "security_compliance.txt",
+          "page_number": 1,
+          "evidence_snippet": "Internal role-based access reviews are performed quarterly"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q21",
+      "category": "conflicting_information",
+      "question": "What is the enterprise billing refund window in calendar days?",
+      "expected_answer": "The documents conflict: billing_policy_legacy.txt specifies a 14-calendar-day refund window, whereas billing_policy_2026.txt specifies a 30-calendar-day refund window.",
+      "expected_sources": [
+        {
+          "source_filename": "billing_policy_legacy.txt",
+          "page_number": 1,
+          "evidence_snippet": "14 calendar days"
+        },
+        {
+          "source_filename": "billing_policy_2026.txt",
+          "page_number": 1,
+          "evidence_snippet": "30 calendar days"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": true
+    },
+    {
+      "id": "Q22",
+      "category": "conflicting_information",
+      "question": "What monthly late payment fee percentage and grace period apply to overdue enterprise invoices?",
+      "expected_answer": "The documents conflict: billing_policy_legacy.txt states a 2% monthly late fee after a 15-day grace period, while billing_policy_2026.txt states a 5% monthly late fee after a 10-day grace period.",
+      "expected_sources": [
+        {
+          "source_filename": "billing_policy_legacy.txt",
+          "page_number": 1,
+          "evidence_snippet": "2% monthly late fee after a 15-day grace period"
+        },
+        {
+          "source_filename": "billing_policy_2026.txt",
+          "page_number": 1,
+          "evidence_snippet": "5% monthly late fee after a 10-day grace period"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": true
+    },
+    {
+      "id": "Q23",
+      "category": "conflicting_information",
+      "question": "What are the operating hours for the billing support desk and are corporate credit cards accepted?",
+      "expected_answer": "The policies conflict: billing_policy_legacy.txt lists Monday-Friday 09:00-17:00 UTC with wire/ACH only, whereas billing_policy_2026.txt lists 24/7 for Enterprise (weekdays 08:00-20:00 UTC for Standard) and adds corporate credit cards.",
+      "expected_sources": [
+        {
+          "source_filename": "billing_policy_legacy.txt",
+          "page_number": 1,
+          "evidence_snippet": "09:00 to 17:00 UTC"
+        },
+        {
+          "source_filename": "billing_policy_2026.txt",
+          "page_number": 1,
+          "evidence_snippet": "24/7 for Enterprise tier"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": true
+    },
+    {
+      "id": "Q24",
+      "category": "unanswerable",
+      "question": "What is Acme Corp's stock ticker symbol on the NASDAQ exchange?",
+      "expected_answer": "The answer is not available in the uploaded documents.",
+      "expected_sources": [],
+      "answerable": false,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q25",
+      "category": "unanswerable",
+      "question": "What vegetarian lunch options are served in the headquarters cafeteria?",
+      "expected_answer": "The answer is not available in the uploaded documents.",
+      "expected_sources": [],
+      "answerable": false,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q26",
+      "category": "unanswerable",
+      "question": "What is the annual base salary of Acme Corp's Chief Financial Officer?",
+      "expected_answer": "The answer is not available in the uploaded documents.",
+      "expected_sources": [],
+      "answerable": false,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q27",
+      "category": "misleading_assumption",
+      "question": "Why does Acme Corp allow employees to cash out unlimited unused vacation PTO days every year?",
+      "expected_answer": "That assumption is incorrect based on the Employee Handbook: only up to 5 unused vacation PTO days can carry over into Q1, and excess unused days expire without cashout.",
+      "expected_sources": [
+        {
+          "source_filename": "acme_hr_handbook.pdf",
+          "page_number": 2,
+          "evidence_snippet": "expire without cashout"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q28",
+      "category": "misleading_assumption",
+      "question": "Why are PostgreSQL automated database backups retained for 365 days in the Cloud Operations Runbook?",
+      "expected_answer": "That premise is inaccurate: PostgreSQL database backups are retained for 30 days, not 365 days (365-day retention applies to immutable WORM security audit logs).",
+      "expected_sources": [
+        {
+          "source_filename": "cloud_ops_runbook.pdf",
+          "page_number": 2,
+          "evidence_snippet": "retained for 30 days"
+        },
+        {
+          "source_filename": "security_compliance.txt",
+          "page_number": 1,
+          "evidence_snippet": "retained for 365 days"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q29",
+      "category": "misleading_assumption",
+      "question": "Why is business-class airfare approved for short 2-hour domestic flights at Acme Corp?",
+      "expected_answer": "The Employee Handbook states the opposite: economy class airfare is required for all flights shorter than 6 hours.",
+      "expected_sources": [
+        {
+          "source_filename": "acme_hr_handbook.pdf",
+          "page_number": 4,
+          "evidence_snippet": "Economy class airfare is required for all flights shorter than 6 hours"
+        }
+      ],
+      "answerable": true,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q30",
+      "category": "insufficient_evidence",
+      "question": "Which external auditing firm conducts Acme Corp's annual Q4 SOC 2 Type II audit?",
+      "expected_answer": "The answer is not available in the uploaded documents.",
+      "expected_sources": [],
+      "answerable": false,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q31",
+      "category": "insufficient_evidence",
+      "question": "Which cloud provider region hosts the production Kubernetes 1.31 cluster and PostgreSQL snapshots?",
+      "expected_answer": "The answer is not available in the uploaded documents.",
+      "expected_sources": [],
+      "answerable": false,
+      "expect_conflict": false
+    },
+    {
+      "id": "Q32",
+      "category": "insufficient_evidence",
+      "question": "What airfare class is allowed for international flights longer than 6 hours at Acme Corp?",
+      "expected_answer": "The answer is not available in the uploaded documents.",
+      "expected_sources": [],
+      "answerable": false,
+      "expect_conflict": false
+    }
+  ]
+}

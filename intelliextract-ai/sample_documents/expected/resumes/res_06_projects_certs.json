@@ -1,0 +1,54 @@
+{
+  "full_name": "PRIYA NAIR",
+  "email": "priya.nair@example.org",
+  "phone_number": null,
+  "location": "Chennai, India",
+  "professional_summary": null,
+  "technical_skills": {
+    "value": ["Python", "FastAPI", "Google Gemini API", "Redis"],
+    "source_quote": "Technical Skills: Python, FastAPI, Google Gemini API, Redis",
+    "is_ambiguous": false,
+    "ambiguity_reason": null
+  },
+  "education": [],
+  "work_experience": [],
+  "projects": [
+    {
+      "name": "IntelliExtract AI",
+      "description": "Structured LLM pipeline and JSON validator",
+      "technologies": ["Python", "FastAPI", "Pydantic"],
+      "url": "https://github.com/example/intelliextract-ai",
+      "source_quote": "1. IntelliExtract AI | Structured LLM pipeline and JSON validator | Technologies: Python, FastAPI, Pydantic | https://github.com/example/intelliextract-ai"
+    },
+    {
+      "name": "VectorSearch Lite",
+      "description": "Lightweight document retriever",
+      "technologies": ["Python", "FAISS"],
+      "url": "https://github.com/example/vectorsearch-lite",
+      "source_quote": "2. VectorSearch Lite | Lightweight document retriever | Technologies: Python, FAISS | https://github.com/example/vectorsearch-lite"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Associate Cloud Engineer",
+      "issuer": "Google Cloud",
+      "issue_date": "2025-03-01",
+      "expiry_date": "2028-03-01",
+      "credential_id": "GCP-ACE-1029",
+      "source_quote": "Google Cloud Associate Cloud Engineer | Google Cloud | Issued: 2025-03-01 | Expires: 2028-03-01 | ID: GCP-ACE-1029"
+    },
+    {
+      "name": "AWS Certified Developer Associate",
+      "issuer": "Amazon Web Services",
+      "issue_date": "2024-11-15",
+      "expiry_date": null,
+      "credential_id": "AWS-DEV-8841",
+      "source_quote": "AWS Certified Developer Associate | Amazon Web Services | Issued: 2024-11-15 | ID: AWS-DEV-8841"
+    }
+  ],
+  "languages": [
+    {"language": "English", "proficiency": "Fluent"},
+    {"language": "Tamil", "proficiency": "Native"}
+  ],
+  "ambiguities": []
+}

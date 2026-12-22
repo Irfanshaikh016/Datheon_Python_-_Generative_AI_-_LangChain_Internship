@@ -1,0 +1,29 @@
+{
+  "full_name": "DEVON BROOKS",
+  "email": null,
+  "phone_number": null,
+  "location": null,
+  "professional_summary": null,
+  "technical_skills": {
+    "value": ["SQL", "Excel", "Power BI"],
+    "source_quote": "Skills: SQL, Excel, Power BI",
+    "is_ambiguous": false,
+    "ambiguity_reason": null
+  },
+  "education": [
+    {
+      "institution": "Oakridge Community College",
+      "degree": "Associate Degree",
+      "field_of_study": "Data Analytics",
+      "start_date": null,
+      "end_date": null,
+      "grade_or_gpa": null,
+      "source_quote": "Oakridge Community College | Associate Degree in Data Analytics"
+    }
+  ],
+  "work_experience": [],
+  "projects": [],
+  "certifications": [],
+  "languages": [],
+  "ambiguities": []
+}
