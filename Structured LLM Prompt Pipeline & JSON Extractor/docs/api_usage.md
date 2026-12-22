@@ -1,4 +1,4 @@
-# IntelliExtract AI — Resume API Usage Guide
+# Structured LLM Prompt Pipeline & JSON Extractor — Resume API Usage Guide
 
 This guide documents all HTTP endpoints for the Resume-only FastAPI backend (`app/main.py` and `app/api/routes.py`).
 
@@ -7,7 +7,7 @@ This guide documents all HTTP endpoints for the Resume-only FastAPI backend (`ap
 ## Starting the Server
 
 ```powershell
-cd intelliextract-ai
+cd "Structured LLM Prompt Pipeline & JSON Extractor"
 .\.venv\Scripts\python.exe -m uvicorn app.main:app --reload
 ```
 - **Swagger UI:** `http://127.0.0.1:8000/docs`

@@ -2,8 +2,8 @@
 
 This repository contains two production-structured Python and Generative AI backend projects built with **FastAPI**, **Pydantic V2**, **LangChain**, **ChromaDB**, and **Google Gemini**:
 
-1. **[`intelliextract-ai/`](intelliextract-ai/README.md)** — **IntelliExtract AI (Resume Analysis Pipeline)**: Converts unstructured resumes and CVs (`.txt`, `.pdf`, `.docx`, or raw text) into strictly validated JSON using the Google Gen AI SDK (`google-genai`), injection-hardened prompts, 3-layer validation (structural, semantic, and source-quote evidence), and a field-level Precision/Recall/F1 evaluation suite.
-2. **[`rag-doc-qa/`](rag-doc-qa/README.md)** — **RAG Document QA**: Retrieval-Augmented Generation backend built with LangChain, ChromaDB, and Google Gemini (`gemini-embedding-001` & `gemini-2.5-flash`) for ingesting `.pdf` and `.txt` documents, chunking with page-level traceability, semantic retrieval, prompt-injection isolation, and verified cited answers.
+1. **[`Structured LLM Prompt Pipeline & JSON Extractor/`](Structured%20LLM%20Prompt%20Pipeline%20%26%20JSON%20Extractor/README.md)** — Converts unstructured resumes and CVs (`.txt`, `.pdf`, `.docx`, or raw text) into strictly validated JSON using the Google Gen AI SDK (`google-genai`), injection-hardened prompts, 3-layer validation (structural, semantic, and source-quote evidence), and a field-level Precision/Recall/F1 evaluation suite.
+2. **[`Document Q&A Assistant With RAG & Vector Embeddings/`](Document%20Q%26A%20Assistant%20With%20RAG%20%26%20Vector%20Embeddings/README.md)** — Retrieval-Augmented Generation backend built with LangChain, ChromaDB, and Google Gemini (`gemini-embedding-001` & `gemini-2.5-flash`) for ingesting `.pdf` and `.txt` documents, chunking with page-level traceability, semantic retrieval, prompt-injection isolation, and verified cited answers.
 
 ---
 
@@ -11,7 +11,7 @@ This repository contains two production-structured Python and Generative AI back
 
 ```text
 -Datheon_Python_-_Generative_AI_-_LangChain_Internship/
-├── intelliextract-ai/                  # Structured Resume Extraction Pipeline (FastAPI + google-genai)
+├── Structured LLM Prompt Pipeline & JSON Extractor/
 │   ├── app/
 │   │   ├── api/                        # GET /health, POST /extract/resume
 │   │   ├── evaluation/                 # Field-level P/R/F1 evaluator & CLI runner
@@ -30,7 +30,7 @@ This repository contains two production-structured Python and Generative AI back
 │   ├── requirements.txt
 │   └── README.md
 │
-├── rag-doc-qa/                         # RAG Document QA Backend (FastAPI + LangChain + ChromaDB)
+├── Document Q&A Assistant With RAG & Vector Embeddings/
 │   ├── app/
 │   │   ├── api/                        # FastAPI routes (/health, /documents, /query) & DI container
 │   │   ├── chunking/                   # RecursiveCharacterTextSplitter with chunk traceability
@@ -60,10 +60,10 @@ This repository contains two production-structured Python and Generative AI back
 
 Each project is self-contained with its own dependencies, environment template (`.env.example`), FastAPI server, evaluation runner, and test suite.
 
-### 1. Run `intelliextract-ai`
+### 1. Run `Structured LLM Prompt Pipeline & JSON Extractor`
 
 ```bash
-cd intelliextract-ai
+cd "Structured LLM Prompt Pipeline & JSON Extractor"
 python -m venv .venv
 # Windows PowerShell: .\.venv\Scripts\Activate.ps1
 # macOS/Linux: source .venv/bin/activate
@@ -79,12 +79,12 @@ pytest tests -v -rs
 python -m app.evaluation.runner --mode mock
 ```
 
-Full documentation: [intelliextract-ai/README.md](intelliextract-ai/README.md)
+Full documentation: [Structured LLM Prompt Pipeline & JSON Extractor/README.md](Structured%20LLM%20Prompt%20Pipeline%20%26%20JSON%20Extractor/README.md)
 
-### 2. Run `rag-doc-qa`
+### 2. Run `Document Q&A Assistant With RAG & Vector Embeddings`
 
 ```bash
-cd rag-doc-qa
+cd "Document Q&A Assistant With RAG & Vector Embeddings"
 python -m venv .venv
 # Windows PowerShell: .\.venv\Scripts\Activate.ps1
 # macOS/Linux: source .venv/bin/activate
@@ -100,4 +100,4 @@ pytest
 python -m evaluation.runner --mode offline
 ```
 
-Full documentation: [rag-doc-qa/README.md](rag-doc-qa/README.md)
+Full documentation: [Document Q&A Assistant With RAG & Vector Embeddings/README.md](Document%20Q%26A%20Assistant%20With%20RAG%20%26%20Vector%20Embeddings/README.md)

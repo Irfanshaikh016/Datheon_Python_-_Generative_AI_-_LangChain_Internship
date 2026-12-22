@@ -1,4 +1,4 @@
-# RAG Document QA
+# Document Q&A Assistant With RAG & Vector Embeddings
 
 Production-structured Retrieval-Augmented Generation (RAG) Document Question Answering backend built with **Python 3.12**, **FastAPI**, **LangChain**, **ChromaDB**, **Pydantic V2**, and **Google Gemini**.
 
@@ -10,7 +10,7 @@ Production-structured Retrieval-Augmented Generation (RAG) Document Question Ans
 Enterprise teams store policies, runbooks, and technical specifications across heterogeneous PDF and plain-text documents. Standard LLM chat interfaces lack access to private documents, suffer from hallucinations, and fail to provide verifiable page-level provenance or prompt-injection isolation.
 
 ### What the Application Does
-**RAG Document QA** ingests `.pdf` and `.txt` files, splits them into traceable overlapping chunks, generates vector embeddings via Google Gemini, persists vectors and metadata in ChromaDB, retrieves semantically relevant chunks with optional document filtering, and generates grounded answers with verified source and page citations via FastAPI.
+**Document Q&A Assistant With RAG & Vector Embeddings** ingests `.pdf` and `.txt` files, splits them into traceable overlapping chunks, generates vector embeddings via Google Gemini, persists vectors and metadata in ChromaDB, retrieves semantically relevant chunks with optional document filtering, and generates grounded answers with verified source and page citations via FastAPI.
 
 ### Main Features
 - **Validated PDF & TXT Ingestion:** Direct `pypdf.PdfReader` and UTF-8 text extraction preserving zero-based internal page indices (`page`) and one-based display citations (`page_number`), with magic-byte checks, null-byte rejection, size limits, and automatic temp-file cleanup.
@@ -96,7 +96,7 @@ Enterprise teams store policies, runbooks, and technical specifications across h
 
 ### 1. Create Python 3.12 Virtual Environment
 ```powershell
-cd rag-doc-qa
+cd "Document Q&A Assistant With RAG & Vector Embeddings"
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```

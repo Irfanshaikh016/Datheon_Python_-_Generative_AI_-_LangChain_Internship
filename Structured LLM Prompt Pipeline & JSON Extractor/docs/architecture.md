@@ -1,6 +1,6 @@
-# IntelliExtract AI — Resume Analysis Architecture
+# Structured LLM Prompt Pipeline & JSON Extractor — Resume Analysis Architecture
 
-This document explains the internal architecture, component responsibilities, security boundaries, and data flows for the Resume-only `intelliextract-ai/` application.
+This document explains the internal architecture, component responsibilities, security boundaries, and data flows for the Resume-only `Structured LLM Prompt Pipeline & JSON Extractor/` application.
 
 ---
 

@@ -1,4 +1,4 @@
-# IntelliExtract AI — Resume Analysis Pipeline
+# Structured LLM Prompt Pipeline & JSON Extractor (IntelliExtract AI)
 
 **Structured LLM Prompt Pipeline & Resume JSON Extractor** built with Python, FastAPI, Pydantic V2, and the official Google Gen AI SDK (`google-genai`).
 
@@ -75,7 +75,7 @@ See [docs/architecture.md](docs/architecture.md) for Mermaid diagrams and compon
 ## 5. Project Directory Structure
 
 ```text
-intelliextract-ai/
+Structured LLM Prompt Pipeline & JSON Extractor/
 ├── app/
 │   ├── __init__.py
 │   ├── main.py                        # FastAPI app factory, lifespan, global 500 handler
@@ -130,7 +130,7 @@ intelliextract-ai/
 
 ### A. Virtual Environment & Dependencies
 ```powershell
-cd intelliextract-ai
+cd "Structured LLM Prompt Pipeline & JSON Extractor"
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
@@ -162,7 +162,7 @@ See [docs/api_usage.md](docs/api_usage.md) for PowerShell examples, full respons
 
 ### Run Mock Evaluation (Offline)
 ```powershell
-cd intelliextract-ai
+cd "Structured LLM Prompt Pipeline & JSON Extractor"
 .\.venv\Scripts\python.exe -m app.evaluation.runner --mode mock
 ```
 > **Disclaimer:** `--mode mock` verifies pipeline wiring, validation checks, and metric math using deterministic mock outputs; it does **not** measure real Gemini extraction accuracy. Use `--mode live` with a valid `GEMINI_API_KEY` for live benchmarking.
